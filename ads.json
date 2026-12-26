@@ -1,0 +1,30 @@
+{
+  "enabled": true,
+  "ads": [
+    {
+      "id": "notice-welcome",
+      "format": "notice",
+      "enabled": true,
+      "text": "To place your ads here, contact kpAstroStudio@gmail.com",
+      "url": "mailto:kpAstroStudio@gmail.com?subject=Advertising%20in%20KP%20Astro%20Studio"
+    },
+    {
+      "id": "card-guide",
+      "format": "card",
+      "enabled": true,
+      "title": "Moving With the Flow — Free KP Handbook",
+      "body": "Read the built-in probabilistic Vedic & KP astrology guide right inside the app. To sponsor this slot, email kpAstroStudio@gmail.com.",
+      "cta": "Open KP Handbook",
+      "url": "#handbook"
+    },
+    {
+      "id": "banner-studio",
+      "format": "banner",
+      "enabled": true,
+      "image": "https://static.wixstatic.com/media/fd5de3_74ac34b532284ce1adc54fb132fa325e~mv2.jpg",
+      "text": "Trade Journal, SIP Simulator, Retirement Planner and much more",
+      "alt": "Trade Journal, SIP Simulator, Retirement Planner and much more",
+      "url": "https://www.tradecontrol.in/"
+    }
+  ]
+}
