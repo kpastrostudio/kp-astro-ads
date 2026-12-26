@@ -17,7 +17,7 @@
   <p>Names, birth dates, times, places, and coordinates are entered by the user. Saved profiles are stored only on the device in <code>%LOCALAPPDATA%\KPAstroStudio</code>. The app does not create an online account and does not upload birth data to the publisher.</p>
 
   <h2>Advertising feed</h2>
-  <p>By default the app downloads the public <code>ads.json</code> feed at <code>https://raw.githubusercontent.com/kpastrostudio/kp-astro-ads/main/ads.json</code> to show a quiet sponsored notice, card, or banner. A local <code>ads.json</code> or <code>config.json</code> can override or disable that feed. The request does not include birth details or profile data. If the feed is disabled, missing, or unreachable, no ads are shown.</p>
+  <p>The app downloads the public <code>ads.json</code> feed at <code>https://raw.githubusercontent.com/kpastrostudio/kp-astro-ads/main/ads.json</code> to show a quiet sponsored notice, card, or banner. Ads are controlled exclusively from that published file. The request does not include birth details or profile data. If the feed is disabled, missing, or unreachable, the app uses the last cached copy or shows no ads.</p>
 
   <h2>Links</h2>
   <p>Sponsored links open in the user's default browser. Those websites have their own privacy policies.</p>
